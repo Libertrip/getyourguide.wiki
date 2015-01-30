@@ -1,4 +1,4 @@
-# Optionals parameters
+# Optional parameters
 
 Optional parameters, which are possible in an API request. Get predefined image formats or a maximal
 number of tours.
