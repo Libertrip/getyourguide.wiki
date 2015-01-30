@@ -1,6 +1,8 @@
 # I. The easy way
 
 ```ruby
+require 'getyourguide'
+
 # required 
 partner_id        = '51456F7C9B'
 options           = {
@@ -21,6 +23,8 @@ parsed_activities = api.call_and_parse(options)
 ### 1. Make a GetYourGuide API call
 
 ```ruby
+require 'getyourguide'
+
 # required 
 partner_id = '51456F7C9B'
 options    = {
