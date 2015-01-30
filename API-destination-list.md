@@ -40,7 +40,7 @@ api_xml    = api.call(options)
 
 `GetYourGuide::GetYourGuideApi.call(options)` returns a [`Nokogiri::XML::Document`](http://www.nokogiri.org/) object.
 
-### 2. Parse GetYourGuide API produts
+### 2. Parse GetYourGuide API destinations
 
 ```ruby
 # ...
