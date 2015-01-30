@@ -16,7 +16,7 @@ api 	            = GetYourGuide::ApiClient.new(partner_id, language)
 parsed_destinations = api.call_and_parse(options)
 ```
 
-`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Destination`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination) objects.
+`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Destination` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination).
 
 # II. API Call and Parse singly
 
@@ -44,10 +44,10 @@ api_xml    = api.call(options)
 
 ```ruby
 # ...
-# api_xml               = api.call(options)
+# api_xml           = api.call(options)
 
-destination_parser      = GetYourGuide::Parsers::Destinations.new(api_xml)
-parsed_destinations 	= product_parser.process
+destination_parser  = GetYourGuide::Parsers::Destinations.new(api_xml)
+parsed_destinations = destination_parser.process
 ```
 
-`GetYourGuide::Parsers::Destinations.process()` returns an Array of [`GetYourGuide::Models::Destination`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination) objects.
+`GetYourGuide::Parsers::Destinations.process()` returns an Array of [`GetYourGuide::Models::Destination` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination).
