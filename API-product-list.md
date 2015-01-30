@@ -4,7 +4,7 @@
 require 'getyourguide'
 
 # required 
-partner_id        = '51456F7C9B'
+partner_id        = 'XXXXXXXXXX'
 options           = {
 	:q => 'product_list',
 	:where => 'Rome'
@@ -36,7 +36,7 @@ parsed_activities = api.call_and_parse(options)
 require 'getyourguide'
 
 # required 
-partner_id = '51456F7C9B'
+partner_id = 'XXXXXXXXXX'
 options    = {
 	:q => 'product_list',
 	:where => 'Rome'
