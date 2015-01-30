@@ -7,6 +7,6 @@ Welcome to the getyourguide Wiki where you'll find lots of additional informatio
   - [`destination_list`](https://github.com/rdlh/getyourguide/wiki/API-destination-list)
   - [`image_format_list`](https://github.com/rdlh/getyourguide/wiki/API-image-format-list)
   - [`category_list`](https://github.com/rdlh/getyourguide/wiki/API-category-list)
-  - [`top_categories`](https://github.com/rdlh/getyourguide/wiki/API-top-categories-list)
+  - [`top_categories`](https://github.com/rdlh/getyourguide/wiki/API-top-categories)
 
 - [Gem's models](https://github.com/rdlh/getyourguide/wiki/Gem-models)
