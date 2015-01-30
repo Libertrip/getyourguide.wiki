@@ -4,16 +4,16 @@
 require 'getyourguide'
 
 # required 
-partner_id        = '51456F7C9B'
-options           = {
+partner_id          = '51456F7C9B'
+options             = {
 	:q => 'destination_list'
 }
 
 # optional (default is set to EN)
-language          = 'fr'
+language            = 'fr'
 
-api 	          = GetYourGuide::ApiClient.new(partner_id, language)
-parsed_activities = api.call_and_parse(options)
+api 	            = GetYourGuide::ApiClient.new(partner_id, language)
+parsed_destinations = api.call_and_parse(options)
 ```
 
 `GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Destination`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination) objects.
@@ -46,8 +46,8 @@ api_xml    = api.call(options)
 # ...
 # api_xml               = api.call(options)
 
-product_parser 		= GetYourGuide::Parsers::Destinations.new(api_xml)
-parsed_activities 	= product_parser.process
+destination_parser      = GetYourGuide::Parsers::Destinations.new(api_xml)
+parsed_destinations 	= product_parser.process
 ```
 
 `GetYourGuide::Parsers::Destinations.process()` returns an Array of [`GetYourGuide::Models::Destination`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination) objects.
