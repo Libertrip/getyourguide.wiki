@@ -3,10 +3,10 @@
 Welcome to the getyourguide Wiki where you'll find lots of additional information about getyourguide and answers to the most frequently asked questions.
 
 - Make API Calls and parse:
-  - [`product_list`](https://github.com/rdlh/getyourguide/wiki/product-list-API)
-  - [`destination_list`](https://github.com/rdlh/getyourguide/wiki/destination-list-API)
-  - [`image_format_list`](https://github.com/rdlh/getyourguide/wiki/image-format-list-API)
-  - [`category_list`](https://github.com/rdlh/getyourguide/wiki/category-list-API)
-  - [`top_categories`](https://github.com/rdlh/getyourguide/wiki/top-categories-list-API)
+  - [`product_list`](https://github.com/rdlh/getyourguide/wiki/API-product-list)
+  - [`destination_list`](https://github.com/rdlh/getyourguide/wiki/API-destination-list)
+  - [`image_format_list`](https://github.com/rdlh/getyourguide/wiki/API-image-format-list)
+  - [`category_list`](https://github.com/rdlh/getyourguide/wiki/API-category-list)
+  - [`top_categories`](https://github.com/rdlh/getyourguide/wiki/API-top-categories-list)
 
 - [Gem's models](https://github.com/rdlh/getyourguide/wiki/Gem-models)
