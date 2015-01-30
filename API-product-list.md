@@ -17,7 +17,7 @@ api 	          = GetYourGuide::ApiClient.new(partner_id, language)
 parsed_activities = api.call_and_parse(options)
 ```
 
-`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Activity`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsactivity) objects.
+`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Activity` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsactivity).
 
 > Attention!
 > 
@@ -55,10 +55,10 @@ api_xml    = api.call(options)
 
 ```ruby
 # ...
-# api_xml               = api.call(options)
+# api_xml         = api.call(options)
 
-product_parser 		= GetYourGuide::Parsers::Products.new(api_xml)
-parsed_activities 	= product_parser.process
+product_parser    = GetYourGuide::Parsers::Products.new(api_xml)
+parsed_activities = product_parser.process
 ```
 
-`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Activity`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsactivity) objects.
+`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Activity` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsactivity).
