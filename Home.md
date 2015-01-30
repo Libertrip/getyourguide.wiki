@@ -10,3 +10,4 @@ Welcome to the getyourguide Wiki where you'll find lots of additional informatio
   - [`top_categories`](https://github.com/Libertrip/getyourguide/wiki/API-top-categories)
 
 - [Gem's models](https://github.com/Libertrip/getyourguide/wiki/Gem-models)
+- [Optional parameters](https://github.com/Libertrip/getyourguide/wiki/API-optional-parameters)
