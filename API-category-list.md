@@ -4,7 +4,7 @@
 require 'getyourguide'
 
 # required 
-partner_id        = '51456F7C9B'
+partner_id        = 'XXXXXXXXXX'
 options           = {
 	:q => 'category_list'
 }
@@ -26,7 +26,7 @@ parsed_categories = api.call_and_parse(options)
 require 'getyourguide'
 
 # required 
-partner_id = '51456F7C9B'
+partner_id = 'XXXXXXXXXX'
 options    = {
 	:q => 'category_list'
 }
