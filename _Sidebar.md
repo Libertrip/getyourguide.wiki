@@ -1,4 +1,3 @@
-Make API Calls and parse:
 * [`product_list`](https://github.com/Libertrip/getyourguide/wiki/API-product-list)
 * [`destination_list`](https://github.com/Libertrip/getyourguide/wiki/API-destination-list)
 * [`image_format_list`](https://github.com/Libertrip/getyourguide/wiki/API-image-format-list)
