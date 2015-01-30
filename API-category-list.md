@@ -18,7 +18,7 @@ parsed_categories = api.call_and_parse(options)
 
 `GetYourGuide::ApiClient.call_and_parse(options)` returns an Array of [`GetYourGuide::Models::Category` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelscategory).
 
-# II. API Call and Parse singly
+# II. API Call and Parse separately
 
 ### 1. Make a GetYourGuide API call
 
