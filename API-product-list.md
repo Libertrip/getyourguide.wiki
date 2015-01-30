@@ -28,7 +28,7 @@ parsed_activities = api.call_and_parse(options)
 >   - `category_list`
 >   - `top_categories`
 
-# II. API Call and Parse singly
+# II. API Call and Parse separately
 
 ### 1. Make a GetYourGuide API call
 
@@ -51,7 +51,7 @@ api_xml    = api.call(options)
 
 `GetYourGuide::GetYourGuideApi.call(options)` returns a [`Nokogiri::XML::Document`](http://www.nokogiri.org/) object.
 
-### 2. Parse GetYourGuide API produts
+### 2. Parse GetYourGuide API products
 
 ```ruby
 # ...
