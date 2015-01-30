@@ -18,7 +18,7 @@ parsed_destinations = api.call_and_parse(options)
 
 `GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::Destination` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsdestination).
 
-# II. API Call and Parse singly
+# II. API Call and Parse separately
 
 ### 1. Make a GetYourGuide API call
 
