@@ -16,7 +16,7 @@ api 	             = GetYourGuide::ApiClient.new(partner_id, language)
 parsed_image_formats = api.call_and_parse(options)
 ```
 
-`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::ImageFormat`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsimageformat) objects.
+`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::ImageFormat` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsimageformat).
 
 # II. API Call and Parse singly
 
@@ -28,7 +28,7 @@ require 'getyourguide'
 # required 
 partner_id = '51456F7C9B'
 options    = {
-	:q => 'product_list'
+	:q => 'image_format_list'
 }
 
 # optional (default is set to EN)
@@ -44,10 +44,10 @@ api_xml    = api.call(options)
 
 ```ruby
 # ...
-# api_xml               = api.call(options)
+# api_xml            = api.call(options)
 
-image_format_parser     = GetYourGuide::Parsers::ImageFormats.new(api_xml)
-parsed_image_formats 	= product_parser.process
+image_format_parser  = GetYourGuide::Parsers::ImageFormats.new(api_xml)
+parsed_image_formats = image_format_parser.process
 ```
 
-`GetYourGuide::Parsers::ImageFormats.process()` returns an Array of [`GetYourGuide::Models::ImageFormat`](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsimageformat) objects.
+`GetYourGuide::Parsers::ImageFormats.process()` returns an Array of [`GetYourGuide::Models::ImageFormat` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsimageformat).
