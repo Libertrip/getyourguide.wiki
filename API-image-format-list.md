@@ -4,7 +4,7 @@
 require 'getyourguide'
 
 # required 
-partner_id           = '51456F7C9B'
+partner_id           = 'XXXXXXXXXX'
 options              = {
 	:q => 'image_format_list'
 }
@@ -26,7 +26,7 @@ parsed_image_formats = api.call_and_parse(options)
 require 'getyourguide'
 
 # required 
-partner_id = '51456F7C9B'
+partner_id = 'XXXXXXXXXX'
 options    = {
 	:q => 'image_format_list'
 }
