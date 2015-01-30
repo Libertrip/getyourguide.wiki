@@ -28,7 +28,7 @@ require 'getyourguide'
 # required 
 partner_id = '51456F7C9B'
 options    = {
-	:q => 'product_list'
+	:q => 'category_list'
 }
 
 # optional (default is set to EN)
@@ -40,7 +40,7 @@ api_xml    = api.call(options)
 
 `GetYourGuide::GetYourGuideApi.call(options)` returns a [`Nokogiri::XML::Document`](http://www.nokogiri.org/) object.
 
-### 2. Parse GetYourGuide API image formats
+### 2. Parse GetYourGuide API categories
 
 ```ruby
 # ...
