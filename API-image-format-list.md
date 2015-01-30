@@ -18,7 +18,7 @@ parsed_image_formats = api.call_and_parse(options)
 
 `GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::ImageFormat` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelsimageformat).
 
-# II. API Call and Parse singly
+# II. API Call and Parse separately
 
 ### 1. Make a GetYourGuide API call
 
