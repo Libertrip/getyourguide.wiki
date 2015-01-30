@@ -28,7 +28,7 @@ parsed_top_categories = api.call_and_parse(options)
 >   - `category_list`
 >   - `top_categories`
 
-# II. API Call and Parse singly
+# II. API Call and Parse separately
 
 ### 1. Make a GetYourGuide API call
 
