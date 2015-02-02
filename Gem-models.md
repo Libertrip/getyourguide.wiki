@@ -9,7 +9,7 @@
 	- `starting_point` as a `Hash{:lat, :lng}`
 	- `indivative_price` as a `Float`
 	- `rating` as a `Float`
-	- `pictures` as an `Array[String]`
+	- `pictures` as an `Array[GetYourGuide::Models::Image]`
 
 
 ***
@@ -45,3 +45,7 @@
 	- `width` as a `Integer`
 	- `height` as a `Integer`
 	- `comment` as a `String`
+
+#### `GetYourGuide::Models::Image`
+	- `ssl` as an `Boolean`
+	- `url` as a `String`
