@@ -7,7 +7,7 @@ require 'getyourguide'
 partner_id            = 'XXXXXXXXXX'
 options               = {
 	:q => 'top_categories',
-	:where => 'Rome'
+	:destination_id => 33
 }
 
 # optional (default is set to EN)
@@ -39,7 +39,7 @@ require 'getyourguide'
 partner_id = 'XXXXXXXXXX'
 options    = {
 	:q => 'top_categories',
-	:where => 'Rome'
+	:destination_id => 33
 }
 
 # optional (default is set to EN)
