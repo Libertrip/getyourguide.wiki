@@ -17,7 +17,7 @@ api 	              = GetYourGuide::ApiClient.new(partner_id, language)
 parsed_top_categories = api.call_and_parse(options)
 ```
 
-`GetYourGuide::Parsers::Products.process()` returns an Array of [`GetYourGuide::Models::TopCategory` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelstopcategory).
+`GetYourGuide::Parsers::TopCategories.process()` returns an Array of [`GetYourGuide::Models::TopCategory` objects](https://github.com/rdlh/getyourguide/wiki/Gem-models#getyourguidemodelstopcategory).
 
 > Attention!
 > 
